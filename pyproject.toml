@@ -1,0 +1,13 @@
+[project]
+name = "laureate-list"
+version = "0.1.0"
+description = "Award-winning movie discovery platform"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=0.79.0",
+    "fastapi>=0.128.7",
+    "pydantic>=2.12.5",
+    "sqlalchemy>=2.0.46",
+    "uvicorn>=0.40.0",
+]
